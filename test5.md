@@ -1,0 +1,1 @@
+This is some content example, I'm really bad at coming up with random words so this is what I have so far as example or placeholder content for this file thank you very musch God bless you I hope Max Verstappen wins this year's Championship, but even if he doesn't win its okay, we can always try next year
