@@ -1,3 +1,1 @@
-/* This is file was created to demonstrate a conflict
-this is the line that has been edited on another branch 
-*/
+//I'm having trouble creating a conflict
