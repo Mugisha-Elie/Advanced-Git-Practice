@@ -1,0 +1,1 @@
+This is file was created to be edited with another branch and cause a conflict and then I will try to correct the conflict using a merge tool
